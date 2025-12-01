@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home Pros - Bringing Your Dream Home To Life</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for aesthetic icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Define Inter font as primary font */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0F172A; /* Tailwind Slate-900: Dark background for premium feel */
+            color: #E2E8F0; /* Default light text */
+        }
+        /* Custom class for the primary Navy accent color */
+        .primary-bg { background-color: #1E293B; /* Tailwind Slate-800 */ }
+        /* Custom class for the secondary Gold/Orange accent color */
+        .accent-color { color: #F97316; /* Tailwind Orange-600 */ }
+        .accent-bg { background-color: #F97316; } 
+        .accent-hover:hover { background-color: #EA580C; /* Tailwind Orange-700 */ }
+
+        /* Ensure smooth scrolling when navigating */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Utility for icon/image sizes */
+        .icon-lg { width: 40px; height: 40px; }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="primary-bg sticky top-0 z-50 shadow-2xl shadow-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="text-2xl font-extrabold flex items-center">
+                    <span class="accent-color">SMART</span>
+                    <span class="text-white">HOME</span>
+                    <span class="text-sm font-light ml-1 text-slate-400">PROS</span>
+                </div>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex space-x-8 text-slate-300 font-medium">
+                    <a href="#hero" class="hover:accent-color transition-colors">Home</a>
+                    <a href="#services" class="hover:accent-color transition-colors">Services</a>
+                    <a href="#team" class="hover:accent-color transition-colors">Team</a>
+                    <a href="#blog" class="hover:accent-color transition-colors">Blog</a>
+                    <a href="#contact" class="hover:accent-color transition-colors">Contact</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <a href="#contact" class="hidden md:block accent-bg text-white font-semibold py-2 px-6 rounded-full accent-hover transition duration-300 shadow-xl shadow-orange-900/50">
+                    Get Started
+                </a>
+
+                <!-- Mobile Menu Button (Hamburger) -->
+                <button class="md:hidden p-2 text-slate-300 hover:accent-color transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="hero" class="py-16 md:py-32 primary-bg relative overflow-hidden border-b border-slate-700/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Content Area -->
+                <div class="pr-0 lg:pr-10">
+                    <!-- Main Headline -->
+                    <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6">
+                        Bringing Your Dream <span class="accent-color">Home</span> To Life
+                    </h1>
+                    <!-- Subtext -->
+                    <p class="text-lg text-slate-400 mb-8 max-w-lg">
+                        We specialize in professional home automation, smart security systems, and high-end renovation projects, providing seamless integration and unparalleled quality.
+                    </p>
+                    
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 mb-10">
+                        <a href="#services" class="accent-bg text-white font-semibold py-3 px-8 rounded-full accent-hover transition duration-300 shadow-xl shadow-orange-900/50 text-center">
+                            View Our Services
+                        </a>
+                        <a href="#contact" class="bg-transparent border border-slate-500 text-slate-300 font-semibold py-3 px-8 rounded-full hover:bg-slate-700/50 transition duration-300 shadow-sm text-center">
+                            Consult An Expert
+                        </a>
+                    </div>
+
+                    <!-- Stats Bar (Similar to the image layout) -->
+                    <div class="flex justify-start space-x-8 pt-6 border-t border-slate-700">
+                        <div class="flex flex-col">
+                            <span class="text-3xl font-bold accent-color">5+</span>
+                            <span class="text-sm text-slate-400">Years in Business</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-3xl font-bold accent-color">100+</span>
+                            <span class="text-sm text-slate-400">Projects Completed</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-3xl font-bold accent-color">5K+</span>
+                            <span class="text-sm text-slate-400">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Image Area with Floating Icons -->
+                <div class="relative w-full h-96 lg:h-[500px] bg-slate-700 rounded-2xl shadow-2xl shadow-slate-900 overflow-hidden">
+                    <!-- Main Image Placeholder (Smiling professional) -->
+                    <img 
+                        src="1245541.jpg"
+                        alt="Smart Home" 
+                        class="absolute inset-0 w-full h-full object-cover object-center"
+                        onerror="this.onerror=null; this.src='https://placehold.co/800x1200/1e293b/f1f1f1?text=Professional+Image';"
+                    >
+                    
+                    <!-- Floating Icon 1 (Security) -->
+                    <div class="absolute top-10 left-5 p-4 primary-bg/90 backdrop-blur-sm rounded-xl shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300">
+                        <i data-lucide="lock" class="icon-lg accent-color"></i>
+                        <p class="text-xs text-slate-300 mt-1">Security</p>
+                    </div>
+
+                    <!-- Floating Icon 2 (Remote) -->
+                    <div class="absolute bottom-10 right-5 p-4 accent-bg/90 backdrop-blur-sm rounded-xl shadow-xl border border-orange-700 transform hover:scale-105 transition duration-300">
+                        <i data-lucide="remote" class="icon-lg text-white"></i>
+                        <p class="text-xs text-white mt-1">Remote</p>
+                    </div>
+
+                    <!-- Floating Icon 3 (Wifi/Control) -->
+                    <div class="absolute top-1/2 left-1/4 p-3 primary-bg/90 backdrop-blur-sm rounded-full shadow-lg border-4 border-slate-800 transform -translate-x-1/2 -translate-y-1/2 hover:ring-2 ring-orange-500 transition duration-300">
+                        <i data-lucide="wifi" class="w-8 h-8 accent-color"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 2. Special Services Section -->
+    <section id="services" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-center text-white mb-4">
+                Our Special Services
+            </h2>
+            <p class="text-xl text-center text-slate-400 mb-12 max-w-3xl mx-auto">
+                Discover the core offerings that make your life simpler, safer, and more efficient.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service Card 1: AC Control -->
+                <div class="primary-bg p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 border border-slate-700 hover:border-orange-600/50">
+                    <i data-lucide="air-vent" class="icon-lg accent-color mb-4"></i>
+                    <h3 class="text-xl font-bold text-white mb-2">AC Control</h3>
+                    <p class="text-slate-400">Automated climate management systems that optimize temperature, saving energy and ensuring maximum comfort.</p>
+                </div>
+
+                <!-- Service Card 2: Remote Control -->
+                <div class="primary-bg p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 border border-slate-700 hover:border-orange-600/50">
+                    <i data-lucide="settings-2" class="icon-lg accent-color mb-4"></i>
+                    <h3 class="text-xl font-bold text-white mb-2">Remote Control</h3>
+                    <p class="text-slate-400">Control all your devices, lighting, and entertainment systems from a single, intuitive mobile application.</p>
+                </div>
+
+                <!-- Service Card 3: Security 24/7 -->
+                <div class="primary-bg p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 border border-slate-700 hover:border-orange-600/50">
+                    <i data-lucide="shield-check" class="icon-lg accent-color mb-4"></i>
+                    <h3 class="text-xl font-bold text-white mb-2">Security 24/7</h3>
+                    <p class="text-slate-400">24/7 monitoring, advanced sensors, and integrated camera systems keep your property and family safe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Feature Block (Text Right) -->
+    <section id="features" class="py-16 md:py-24 primary-bg border-t border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Image Placeholder (Left) -->
+                <div class="w-full h-80 md:h-96 rounded-2xl shadow-2xl shadow-slate-900 overflow-hidden border border-slate-700">
+                    <img 
+                        src="3037311.jpg"
+                        alt="Network of smart home devices" 
+                        class="w-full h-full object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/1000x800/293a4f/f1f1f1?text=Network+Image';"
+                    >
+                </div>
+                
+                <!-- Content (Right) -->
+                <div>
+                    <h2 class="text-4xl font-extrabold text-white mb-4">
+                        One Control For Everything
+                    </h2>
+                    <p class="text-xl text-slate-400 mb-6">
+                        Seamlessly manage your entire home ecosystem from a single dashboard. No more juggling multiple apps and interfaces.
+                    </p>
+                    <ul class="space-y-3 text-slate-300 mb-8">
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-5 h-5 accent-color mr-2"></i> Unified system integration.</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-5 h-5 accent-color mr-2"></i> Personalized automation routines.</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-5 h-5 accent-color mr-2"></i> Real-time energy monitoring.</li>
+                    </ul>
+                    <a href="#" class="accent-bg text-white font-semibold py-3 px-8 rounded-full accent-hover transition duration-300 shadow-lg shadow-orange-900/50">
+                        Learn How It Works
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Experience Block (Text Left - Reversed Layout) -->
+    <section id="team" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Content (Left) -->
+                <div class="order-2 lg:order-1">
+                    <h2 class="text-4xl font-extrabold text-white mb-4">
+                        Experience The Best With Us
+                    </h2>
+                    <p class="text-xl text-slate-400 mb-6">
+                        Our dedicated team of certified professionals ensures every installation and renovation is executed with precision, quality, and care.
+                    </p>
+                    <ul class="space-y-3 text-slate-300 mb-8">
+                        <li class="flex items-center"><i data-lucide="award" class="w-5 h-5 accent-color mr-2"></i> Certified and experienced technicians.</li>
+                        <li class="flex items-center"><i data-lucide="star" class="w-5 h-5 accent-color mr-2"></i> 5-star rated customer support.</li>
+                        <li class="flex items-center"><i data-lucide="tool" class="w-5 h-5 accent-color mr-2"></i> Guaranteed quality workmanship.</li>
+                    </ul>
+                    <a href="#" class="accent-bg text-white font-semibold py-3 px-8 rounded-full accent-hover transition duration-300 shadow-lg shadow-orange-900/50">
+                        Meet The Team
+                    </a>
+                </div>
+
+                <!-- Image Placeholder (Right) -->
+                <div class="order-1 lg:order-2 w-full h-80 md:h-96 rounded-2xl shadow-2xl shadow-slate-900 overflow-hidden border border-slate-700">
+                    <img 
+                        src="annie-spratt-hCb3lIB8L8E-unsplash22.jpg"
+                        alt="Two professionals reviewing plans on a mobile device" 
+                        class="w-full h-full object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/1000x800/293a4f/f1f1f1?text=Team+Image';"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Projects Gallery -->
+    <section id="projects" class="py-16 md:py-24 primary-bg border-t border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-center text-white mb-4">
+                Complete Home Projects
+            </h2>
+            <p class="text-xl text-center text-slate-400 mb-12 max-w-3xl mx-auto">
+                See the stunning results of our recent home automation and interior design projects.
+            </p>
+
+            <!-- Responsive 3x2 Grid for Project Images -->
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+                <!-- Project 1 -->
+                <div class="relative group aspect-square rounded-xl overflow-hidden shadow-2xl shadow-slate-900/70 hover:shadow-orange-900/50 transition duration-300 border border-slate-700">
+                    <img 
+                        src="hand-holding-smartphone-home33.jpg"
+                        alt="Modern Living Room" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x600/293a4f/f1f1f1?text=Project+1';"
+                    >
+                    <div class="absolute inset-0 bg-black bg-opacity-50 group-hover:bg-opacity-70 transition duration-300 flex items-end p-4">
+                        <p class="text-white font-semibold">Living Room Automation</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="relative group aspect-square rounded-xl overflow-hidden shadow-2xl shadow-slate-900/70 hover:shadow-orange-900/50 transition duration-300 border border-slate-700">
+                    <img 
+                        src="home-automation-with-water-boiler-device.jpg" 
+                        alt="Smart Kitchen" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x600/293a4f/f1f1f1?text=Project+2';"
+                    >
+                    <div class="absolute inset-0 bg-black bg-opacity-50 group-hover:bg-opacity-70 transition duration-300 flex items-end p-4">
+                        <p class="text-white font-semibold">Integrated Kitchen Design</p>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="relative group aspect-square rounded-xl overflow-hidden shadow-2xl shadow-slate-900/70 hover:shadow-orange-900/50 transition duration-300 border border-slate-700">
+                    <img 
+                        src="financial-advisor-evaluates-capital-funds-records-pc-files44.jpg" 
+                        alt="Home Office Setup" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x600/293a4f/f1f1f1?text=Project+3';"
+                    >
+                    <div class="absolute inset-0 bg-black bg-opacity-50 group-hover:bg-opacity-70 transition duration-300 flex items-end p-4">
+                        <p class="text-white font-semibold">Home Office Setup</p>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="relative group aspect-square rounded-xl overflow-hidden shadow-2xl shadow-slate-900/70 hover:shadow-orange-900/50 transition duration-300 border border-slate-700">
+                    <img 
+                        src="digital-tablet-screen-with-smart-home-controller-wooden-table55.jpg" 
+                        alt="Elegant Bedroom" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x600/293a4f/f1f1f1?text=Project+4';"
+                    >
+                    <div class="absolute inset-0 bg-black bg-opacity-50 group-hover:bg-opacity-70 transition duration-300 flex items-end p-4">
+                        <p class="text-white font-semibold">Automated Bedroom</p>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="relative group aspect-square rounded-xl overflow-hidden shadow-2xl shadow-slate-900/70 hover:shadow-orange-900/50 transition duration-300 border border-slate-700">
+                    <img 
+                        src="side-view-hand-with-smartphone-smart-light66.jpg" 
+                        alt="Outdoor Lighting" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x600/293a4f/f1f1f1?text=Project+5';"
+                    >
+                    <div class="absolute inset-0 bg-black bg-opacity-50 group-hover:bg-opacity-70 transition duration-300 flex items-end p-4">
+                        <p class="text-white font-semibold">Smart Outdoor Lighting</p>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="relative group aspect-square rounded-xl overflow-hidden shadow-2xl shadow-slate-900/70 hover:shadow-orange-900/50 transition duration-300 border border-slate-700">
+                    <img 
+                        src="thanit2022february_5377.jpg" 
+                        alt="Security Panel" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x600/293a4f/f1f1f1?text=Project+6';"
+                    >
+                    <div class="absolute inset-0 bg-black bg-opacity-50 group-hover:bg-opacity-70 transition duration-300 flex items-end p-4">
+                        <p class="text-white font-semibold">Central Security Hub</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Subscribe/Newsletter Section -->
+    <section id="newsletter" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 primary-bg p-10 md:p-16 rounded-2xl shadow-2xl shadow-slate-900 border border-slate-700">
+            <h2 class="text-3xl font-extrabold text-white mb-4">
+                Subscribe To Our Newsletter.
+            </h2>
+            <p class="text-lg text-slate-400 mb-8 max-w-xl">
+                Get the latest news on smart home technology, exclusive offers, and renovation tips delivered straight to your inbox.
+            </p>
+            
+            <form class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 max-w-2xl">
+                <input 
+                    type="email" 
+                    placeholder="Enter your email address" 
+                    class="w-full sm:flex-grow p-4 border border-slate-600 bg-slate-800 text-white rounded-lg focus:ring-2 focus:ring-orange-600 focus:border-orange-600 transition shadow-inner"
+                    required
+                >
+                <button type="submit" class="accent-bg text-white font-semibold py-4 px-8 rounded-lg accent-hover transition duration-300 shadow-xl shadow-orange-900/50 text-center">
+                    Subscribe
+                </button>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- 7. Footer -->
+    <footer id="contact" class="bg-gray-900 text-slate-400 py-12 border-t border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <!-- Col 1: Logo & Mission -->
+                <div class="col-span-2 md:col-span-1">
+                    <div class="text-2xl font-extrabold flex items-center mb-4">
+                        <span class="accent-color">SMART</span>
+                        <span class="text-white">HOME</span>
+                    </div>
+                    <p class="text-sm">Bringing the future of living to your doorstep with excellence and innovation.</p>
+                </div>
+
+                <!-- Col 2: Company -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:accent-color transition">About Us</a></li>
+                        <li><a href="#" class="hover:accent-color transition">Our Team</a></li>
+                        <li><a href="#" class="hover:accent-color transition">Careers</a></li>
+                        <li><a href="#" class="hover:accent-color transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Services -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:accent-color transition">Automation</a></li>
+                        <li><a href="#" class="hover:accent-color transition">Security</a></li>
+                        <li><a href="#" class="hover:accent-color transition">Renovation</a></li>
+                        <li><a href="#" class="hover:accent-color transition">Consulting</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Support -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:accent-color transition">Help Center</a></li>
+                        <li><a href="#" class="hover:accent-color transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:accent-color transition">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 5: Connect -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Connect</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:accent-color transition">Facebook</a></li>
+                        <li><a href="#" class="hover:accent-color transition">Instagram</a></li>
+                        <li><a href="#" class="hover:accent-color transition">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm">
+                &copy; 2024 Smart Home Pros. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
